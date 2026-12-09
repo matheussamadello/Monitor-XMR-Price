@@ -1,4 +1,4 @@
-timestamp: 2026-12-09 05:00 UTC
+timestamp: 2026-12-09 06:00 UTC
 fonte: Kraken OHLC — interval=1440 (diario) e interval=10080 (semanal)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
 nota: campos *_fechado usam apenas velas fechadas; *_provisorio inclui a vela em formacao
@@ -8,17 +8,17 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 XMR/USD
 timeframe: diario
-preco_atual: 347.45
+preco_atual: 347.20
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-09
 candle_atual_open: 346.83
 candle_atual_high: 349.93
 candle_atual_low: 340.12
-candle_atual_close_provisorio: 347.45
-candle_atual_var_pct_desde_abertura: 0.18
+candle_atual_close_provisorio: 347.20
+candle_atual_var_pct_desde_abertura: 0.11
 ema89: 483.68
 posicao_vs_ema89: abaixo
-distancia_ema89_pct: -28.16
+distancia_ema89_pct: -28.22
 
 # principais: calculados SOMENTE com velas fechadas
 rsi_length: 21
@@ -39,7 +39,7 @@ atr14_pct: 13.39
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 38.87
+rsi_provisorio: 38.84
 di_plus_provisorio: 14.01
 di_minus_provisorio: 29.36
 adx_provisorio: 30.70
@@ -83,18 +83,18 @@ resistencia_macro_788_811_tipo: resistencia_macro_manual
 resistencia_macro_788_811_inferior: 797.00
 resistencia_macro_788_811_superior: 803.00
 resistencia_macro_788_811_estado: abaixo
-resistencia_macro_788_811_distancia_pct: -56.57
+resistencia_macro_788_811_distancia_pct: -56.60
 
-fracao_periodo_decorrida: 0.209
+fracao_periodo_decorrida: 0.250
 volume_parcial: sim
-volume_atual: 1975.2103
+volume_atual: 2325.1865
 volume_ultima_fechada: 13829.4901
 volume_media20: 15761.1659
 volume_vs_media_pct: -12.26
 volume_referencia: ultima_vela_fechada
 volume_classificacao: normal
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 1723
+trades_vela_atual: 1960
 
 estrutura_preco: LH_LL
 estrutura_tendencia: baixa
@@ -114,11 +114,11 @@ sombra_sup_pct_range: 21.92
 sombra_inf_pct_range: 0.20
 sombra_sup_vs_corpo: 0.28
 sombra_inf_vs_corpo: 0.00
-candle_atual_corpo_pct_range: 6.32
-candle_atual_sombra_sup_pct_range: 25.28
+candle_atual_corpo_pct_range: 3.77
+candle_atual_sombra_sup_pct_range: 27.83
 candle_atual_sombra_inf_pct_range: 68.40
-candle_atual_sombra_sup_vs_corpo: 4.00
-candle_atual_sombra_inf_vs_corpo: 10.82
+candle_atual_sombra_sup_vs_corpo: 7.38
+candle_atual_sombra_inf_vs_corpo: 18.14
 
 eventos: nenhum cruzamento nesta vela
 mediana_corpo_20: 24.955000
@@ -133,12 +133,12 @@ padrao_em_formacao: nenhum
 alertas_tecnicos: perda_suporte_confirmada_500, adx_subindo_com_di_minus_dominante, divergencia_bullish_regular_confirmada
 
 zonas_automaticas_total: 6
-zona_auto_1: id=usd|diario|z43 tipo=resistencia status=ativa estado=abaixo score=74 estrutural=345.762623-361.177377 operacional=348.167940-358.772040 centro=353.469990 toques=16 rejeicoes=7 role_reversal=sim dist_pct=-1.70 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_2: id=usd|diario|z56 tipo=suporte status=ativa estado=abaixo score=72 estrutural=367.928510-372.071490 operacional=364.450000-375.550000 centro=370.000000 toques=14 rejeicoes=10 role_reversal=sim dist_pct=-6.09 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_3: id=usd|diario|z63 tipo=suporte status=ativa estado=abaixo score=83 estrutural=369.939978-383.170022 operacional=370.906675-382.203325 centro=376.555000 toques=16 rejeicoes=8 role_reversal=sim dist_pct=-7.73 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_4: id=usd|diario|z62 tipo=suporte status=ativa estado=acima score=71 estrutural=328.071657-345.918343 operacional=331.939019-342.048837 centro=336.993928 toques=18 rejeicoes=11 role_reversal=sim dist_pct=3.10 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_5: id=usd|diario|z53 tipo=suporte status=ativa estado=acima score=71 estrutural=306.895780-319.604220 operacional=308.551250-317.948750 centro=313.250000 toques=14 rejeicoes=9 role_reversal=sim dist_pct=10.92 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_6: id=usd|diario|z54 tipo=suporte status=ativa estado=acima score=70 estrutural=297.647906-306.302094 operacional=297.445375-306.504625 centro=301.975000 toques=12 rejeicoes=8 role_reversal=sim dist_pct=15.06 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_1: id=usd|diario|z43 tipo=resistencia status=ativa estado=abaixo score=74 estrutural=345.762623-361.177377 operacional=348.167940-358.772040 centro=353.469990 toques=16 rejeicoes=7 role_reversal=sim dist_pct=-1.77 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_2: id=usd|diario|z56 tipo=suporte status=ativa estado=abaixo score=72 estrutural=367.928510-372.071490 operacional=364.450000-375.550000 centro=370.000000 toques=14 rejeicoes=10 role_reversal=sim dist_pct=-6.16 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_3: id=usd|diario|z63 tipo=suporte status=ativa estado=abaixo score=83 estrutural=369.939978-383.170022 operacional=370.906675-382.203325 centro=376.555000 toques=16 rejeicoes=8 role_reversal=sim dist_pct=-7.80 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_4: id=usd|diario|z62 tipo=suporte status=ativa estado=acima score=71 estrutural=328.071657-345.918343 operacional=331.939019-342.048837 centro=336.993928 toques=18 rejeicoes=11 role_reversal=sim dist_pct=3.03 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_5: id=usd|diario|z53 tipo=suporte status=ativa estado=acima score=71 estrutural=306.895780-319.604220 operacional=308.551250-317.948750 centro=313.250000 toques=14 rejeicoes=9 role_reversal=sim dist_pct=10.84 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_6: id=usd|diario|z54 tipo=suporte status=ativa estado=acima score=70 estrutural=297.647906-306.302094 operacional=297.445375-306.504625 centro=301.975000 toques=12 rejeicoes=8 role_reversal=sim dist_pct=14.98 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 
 confluencia_entrada: nenhuma
 confluencia_pullback: divergencia_bullish_confirmada
@@ -219,16 +219,16 @@ niveis_manuais_faixas_corroboradas: 7 de 8
 niveis_manuais_faixas_sem_zona: faixa_0_00729_0_0074
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.209
+fracao_periodo_decorrida: 0.250
 volume_parcial: sim
-volume_atual: 920.3694
+volume_atual: 944.6124
 volume_ultima_fechada: 3200.1911
 volume_media20: 4320.7944
 volume_vs_media_pct: -25.94
 volume_referencia: ultima_vela_fechada
 volume_classificacao: abaixo_da_media
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 2381
+trades_vela_atual: 2467
 
 estrutura_preco: HH_HL
 estrutura_tendencia: alta
@@ -283,17 +283,17 @@ deterioracao_tendencia: rompimento_falhou
 
 XMR/USD
 timeframe: semanal
-preco_atual: 347.45
+preco_atual: 347.20
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-03
 candle_atual_open: 388.59
 candle_atual_high: 395.83
 candle_atual_low: 236.55
-candle_atual_close_provisorio: 347.45
-candle_atual_var_pct_desde_abertura: -10.59
+candle_atual_close_provisorio: 347.20
+candle_atual_var_pct_desde_abertura: -10.65
 ema89: 382.81
 posicao_vs_ema89: abaixo
-distancia_ema89_pct: -9.24
+distancia_ema89_pct: -9.30
 
 # principais: calculados SOMENTE com velas semanais fechadas
 rsi_length: 14
@@ -321,7 +321,7 @@ atr14_pct: 21.54
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento semanal. NAO sao a referencia principal.
-rsi_provisorio: 37.60
+rsi_provisorio: 37.58
 di_plus_provisorio: 16.60
 di_minus_provisorio: 28.80
 adx_provisorio: 33.52
@@ -365,18 +365,18 @@ resistencia_macro_788_811_tipo: resistencia_macro_manual
 resistencia_macro_788_811_inferior: 797.00
 resistencia_macro_788_811_superior: 803.00
 resistencia_macro_788_811_estado: abaixo
-resistencia_macro_788_811_distancia_pct: -56.57
+resistencia_macro_788_811_distancia_pct: -56.60
 
-fracao_periodo_decorrida: 0.887
+fracao_periodo_decorrida: 0.893
 volume_parcial: sim
-volume_atual: 125186.7702
+volume_atual: 125536.7464
 volume_ultima_fechada: 106258.4630
 volume_media20: 66516.9277
 volume_vs_media_pct: 59.75
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 95681
+trades_vela_atual: 95918
 volume_semana_dias_fechados: 6
 volume_semana_soma_dias_fechados: 123211.5599
 volume_semanas_anteriores_mesmos_dias_media: 62855.9141
@@ -400,11 +400,11 @@ sombra_sup_pct_range: 7.32
 sombra_inf_pct_range: 11.71
 sombra_sup_vs_corpo: 0.09
 sombra_inf_vs_corpo: 0.14
-candle_atual_corpo_pct_range: 25.83
+candle_atual_corpo_pct_range: 25.99
 candle_atual_sombra_sup_pct_range: 4.55
-candle_atual_sombra_inf_pct_range: 69.63
-candle_atual_sombra_sup_vs_corpo: 0.18
-candle_atual_sombra_inf_vs_corpo: 2.70
+candle_atual_sombra_inf_pct_range: 69.47
+candle_atual_sombra_sup_vs_corpo: 0.17
+candle_atual_sombra_inf_vs_corpo: 2.67
 
 eventos_semanal: DI+ cruzou ABAIXO de DI- nesta vela
 mediana_corpo_20: 22.335000
@@ -419,12 +419,12 @@ padrao_em_formacao: nenhum
 alertas_tecnicos: perda_suporte_confirmada_fraca_500, di_minus_cruzando_acima_di_plus, recuperado_500
 
 zonas_automaticas_total: 6
-zona_auto_1: id=usd|semanal|z24 tipo=suporte status=ativa estado=abaixo score=78 estrutural=374.815122-386.304878 operacional=374.851600-386.268400 centro=380.560000 toques=7 rejeicoes=3 role_reversal=nao dist_pct=-8.70 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_2: id=usd|semanal|z13 tipo=resistencia status=ativa estado=abaixo score=89 estrutural=417.076104-440.503896 operacional=418.476265-431.221735 centro=424.849000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-18.22 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_3: id=usd|semanal|z29 tipo=suporte status=ativa estado=abaixo score=92 estrutural=451.795122-460.164878 operacional=449.140300-462.819700 centro=455.980000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-23.80 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_4: id=usd|semanal|z23 tipo=suporte status=enfraquecida estado=em_teste score=85 estrutural=337.047827-360.972173 operacional=341.600925-352.005015 centro=346.802970 toques=4 rejeicoes=3 role_reversal=sim dist_pct=0.19 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_5: id=usd|semanal|z26 tipo=suporte status=enfraquecida estado=acima score=69 estrutural=310.186835-321.633165 operacional=311.171350-320.648650 centro=315.910000 toques=3 rejeicoes=3 role_reversal=nao dist_pct=9.98 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_6: id=usd|semanal|z11 tipo=suporte status=enfraquecida estado=acima score=71 estrutural=286.131081-301.698919 operacional=289.506275-298.323725 centro=293.915000 toques=9 rejeicoes=6 role_reversal=sim dist_pct=18.21 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_1: id=usd|semanal|z24 tipo=suporte status=ativa estado=abaixo score=78 estrutural=374.815122-386.304878 operacional=374.851600-386.268400 centro=380.560000 toques=7 rejeicoes=3 role_reversal=nao dist_pct=-8.77 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_2: id=usd|semanal|z13 tipo=resistencia status=ativa estado=abaixo score=89 estrutural=417.076104-440.503896 operacional=418.476265-431.221735 centro=424.849000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-18.28 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_3: id=usd|semanal|z29 tipo=suporte status=ativa estado=abaixo score=92 estrutural=451.795122-460.164878 operacional=449.140300-462.819700 centro=455.980000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-23.86 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_4: id=usd|semanal|z23 tipo=suporte status=enfraquecida estado=em_teste score=85 estrutural=337.047827-360.972173 operacional=341.600925-352.005015 centro=346.802970 toques=4 rejeicoes=3 role_reversal=sim dist_pct=0.11 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_5: id=usd|semanal|z26 tipo=suporte status=enfraquecida estado=acima score=69 estrutural=310.186835-321.633165 operacional=311.171350-320.648650 centro=315.910000 toques=3 rejeicoes=3 role_reversal=nao dist_pct=9.90 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_6: id=usd|semanal|z11 tipo=suporte status=enfraquecida estado=acima score=71 estrutural=286.131081-301.698919 operacional=289.506275-298.323725 centro=293.915000 toques=9 rejeicoes=6 role_reversal=sim dist_pct=18.13 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 
 confluencia_entrada: estrutura_de_alta_preservada
 confluencia_pullback: tendencia_hh_hl_preservada, rsi_esfriando
@@ -507,16 +507,16 @@ niveis_manuais_faixas_corroboradas: 7 de 8
 niveis_manuais_faixas_sem_zona: faixa_0_00602_0_006075
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.887
+fracao_periodo_decorrida: 0.893
 volume_parcial: sim
-volume_atual: 28396.0937
+volume_atual: 28420.3367
 volume_ultima_fechada: 29819.4034
 volume_media20: 11373.0523
 volume_vs_media_pct: 162.19
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: crescente
-trades_vela_atual: 105212
+trades_vela_atual: 105298
 volume_semana_dias_fechados: 6
 volume_semana_soma_dias_fechados: 27475.7243
 volume_semanas_anteriores_mesmos_dias_media: 11810.9679
