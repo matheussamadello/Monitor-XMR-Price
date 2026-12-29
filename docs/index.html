@@ -225,12 +225,12 @@ dl{margin:0;display:grid;gap:8px}
 <script id="tema-inicial">try{var t=localStorage.getItem("tema");if(t==="claro"||(!t&&!matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.setAttribute("data-tema","claro")}catch(e){}</script>
 <body>
 <div class="pagina">
-<header class="topo"><h1>Monitor <b>XMR</b></h1><div class="carimbo"><time datetime="2026-12-28T23:02:00Z">2026-12-28 23:02 UTC</time><span class="idade" id="idade" data-ts="2026-12-28T23:02:00Z"></span><button type="button" class="btn-tema" id="btn-tema" aria-pressed="true" title="Alternar night mode" aria-label="Alternar night mode"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button></div></header>
+<header class="topo"><h1>Monitor <b>XMR</b></h1><div class="carimbo"><time datetime="2026-12-29T00:00:00Z">2026-12-29 00:00 UTC</time><span class="idade" id="idade" data-ts="2026-12-29T00:00:00Z"></span><button type="button" class="btn-tema" id="btn-tema" aria-pressed="true" title="Alternar night mode" aria-label="Alternar night mode"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></button></div></header>
 <div class="sel-par" role="group" aria-label="Par exibido"><button type="button" data-sel="XMR/USD" aria-pressed="true">XMR/USD</button><button type="button" data-sel="XMR/BTC" aria-pressed="false">XMR/BTC</button></div>
-<section class="leituras"><h2>Contexto</h2><div class="leitura" data-par="XMR/USD"><span class="lp">XMR/USD</span><div class="lh neutro"><span class="lt">longo</span><span class="lr">na média longa</span><button type="button" class="aj" aria-describedby="aj-usd-longo" aria-label="O que significa: na média longa">?</button><span class="ajt" id="aj-usd-longo" role="tooltip">O fechamento semanal está perto da média das últimas 89 semanas, a menos de uma oscilação semanal típica: nem esticado para cima, nem descontado para baixo.</span><span class="lz">fechou a semana 8,3% abaixo da faixa manual de 410 a 414, perto da média longa (−0,7%), momentum normal, queda ainda forte</span></div><div class="lh atencao"><span class="lt">curto</span><span class="lr">sinais de enfraquecimento</span><button type="button" class="aj" aria-describedby="aj-usd-curto" aria-label="O que significa: sinais de enfraquecimento">?</button><span class="ajt" id="aj-usd-curto" role="tooltip">O fechamento diário trouxe sinais de perda de força, sem nenhum evento nos níveis pontuais manuais.</span><span class="lz">fechamento 10,1% abaixo da média diária</span></div><span class="lradar">região amadurecida sem faixa manual: 241,90–243,23 (score 92, 6 toques, abaixo do fechamento) | 345,76–361,18 (score 83, 16 toques, abaixo do fechamento) | 369,73–383,38 (score 80, 17 toques, abaixo do fechamento)</span></div><div class="leitura" data-par="XMR/BTC"><span class="lp">XMR/BTC</span><div class="lh neutro"><span class="lt">longo</span><span class="lr">acima da média, sem esticamento</span><button type="button" class="aj" aria-describedby="aj-btc-longo" aria-label="O que significa: acima da média, sem esticamento">?</button><span class="ajt" id="aj-btc-longo" role="tooltip">O fechamento está bem acima da média das últimas 89 semanas, sem exagero: é o estado normal de uma tendência de alta.</span><span class="lz">fechou a semana 1,8% abaixo da faixa manual de 0,00819 a 0,00829, bem acima da média longa (+53,0%), momentum normal, alta ainda forte</span></div><div class="lh atencao"><span class="lt">curto</span><span class="lr">rompimento falhou</span><button type="button" class="aj" aria-describedby="aj-btc-curto" aria-label="O que significa: rompimento falhou">?</button><span class="ajt" id="aj-btc-curto" role="tooltip">O preço atravessou um nível pontual manual e fechou de volta no lado anterior: o rompimento não se sustentou.</span><span class="lz">resistência de 0,00825, fechamento 11,0% acima da média diária</span></div><span class="lradar obs">em observação, sem recomendação: 0,00773863–0,00778937 (score 70, 6 toques, abaixo do fechamento) — pivô único com score abaixo de 80</span></div><p class="nota"><b>Longo</b> compara o fechamento semanal com a média das últimas 89 semanas. <b>Curto</b> diz o que aconteceu no fechamento diário, o timeframe de timing, calibrado para 1 a 6 semanas e não para o dia. Perto e longe levam em conta o quanto cada par oscila; amarelo quer dizer <b>vale olhar</b>, não bom nem ruim. Não é recomendação.</p></section>
-<section class="pares"><article class="par" data-par="XMR/USD"><header><h2>XMR/USD</h2><div class="preco">389,40</div></header><div class="sr estrutura-ajuda"><span class="sr-i"><span class="sr-r">Suporte</span><b class="fraco">nenhum nível manual</b></span><span class="sr-i"><span class="sr-r">Resistência</span><b>410–414</b><small>+5,3%</small></span><button type="button" class="aj" aria-describedby="aj-sr-usd" aria-label="O que significa: Suporte e resistência">?</button><span class="ajt" id="aj-sr-usd" role="tooltip">Níveis manuais mais próximos abaixo e acima da cotação: faixas e linhas como a de 550. O papel vem da posição: linha rompida para cima vira suporte. O estado (rompido, em reteste) é o do fechamento diário.</span></div><div class="tfs"><div class="tf"><h3>Diário</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">399,57<small>2026-12-27</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="baixa">abaixo<small>10,08%</small></dd></div><div class="m"><dt>RSI(21)</dt><dd class="">49,2</dd></div><div class="m"><dt>ADX / DI (28/42)</dt><dd class="baixa">27,2<small>+17,5 / −20,9</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="baixa">baixa<button type="button" class="aj" aria-describedby="aj-estrutura-usd-diario" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: baixa">?</button><span class="ajt" id="aj-estrutura-usd-diario" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo e fundo mais recentes abaixo dos anteriores. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="baixa">Baixa consistente<button type="button" class="aj" aria-describedby="aj-sequencia-usd-diario" aria-label="O que significa: Baixa consistente">?</button><span class="ajt" id="aj-sequencia-usd-diario" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos caindo nas 3 comparações de cada grupo. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente e ampliada alinhadas em baixa</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 0 subindo · 3 caindo · 0 iguais<br>Fundos: 0 subindo · 3 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-10-29: 649,40<br>2026-11-04: 647,02<br>2026-11-26: 528,56<br>2026-12-13: 375,74</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-10-30: 572,49<br>2026-11-14: 455,00<br>2026-11-21: 422,00<br>2026-12-05: 236,55</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip risco" title="perda_suporte_confirmada_500">Fechou abaixo de 500: perda de suporte confirmada</span><span class="chip" title="divergencia_bearish_oculta_confirmada">Divergência oculta de baixa no RSI, confirmada</span><span class="chip" title="arquivado_500">Ciclo de 500 arquivado: o preço se afastou</span><span class="chip risco" title="estrutura_de_baixa">Estrutura recente de baixa</span><span class="chip risco" title="di_minus_dominante_com_estrutura_nao_altista">Vendedores no comando, sem estrutura recente de alta</span></div></div><div class="tf"><h3>Semanal</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">378,57<small>semana até 2026-12-23</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="baixa">abaixo<small>0,72%</small></dd></div><div class="m"><dt>RSI(14)</dt><dd class="">41,7</dd></div><div class="m"><dt>ADX / DI (14/21)</dt><dd class="baixa">32,7<small>+16,6 / −26,3</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="fraco">lateral em expansão<button type="button" class="aj" aria-describedby="aj-estrutura-usd-semanal" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: lateral em expansão">?</button><span class="ajt" id="aj-estrutura-usd-semanal" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo mais alto e fundo mais baixo, a faixa entre eles abrindo. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="alta">Predomínio de alta<button type="button" class="aj" aria-describedby="aj-sequencia-usd-semanal" aria-label="O que significa: Predomínio de alta">?</button><span class="ajt" id="aj-sequencia-usd-semanal" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos subindo em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente lateral dentro de contexto ampliado predominantemente altista</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 2 subindo · 1 caindo · 0 iguais<br>Fundos: 2 subindo · 1 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-04-30: 437,58<br>2026-06-11: 426,32<br>2026-09-17: 633,90<br>2026-10-22: 656,74</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-06-04: 292,00<br>2026-06-25: 298,95<br>2026-10-08: 483,00<br>2026-12-03: 236,55</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip risco" title="perda_suporte_confirmada_500">Fechou abaixo de 500: perda de suporte confirmada</span><span class="chip risco" title="perda_estrutura_alta_novo_LL">Fundo mais baixo: estrutura recente de alta perdida</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span><span class="chip risco" title="di_minus_dominante_com_estrutura_nao_altista">Vendedores no comando, sem estrutura recente de alta</span></div></div></div><div class="grafico"><div class="tv-barra" role="group" aria-label="Timeframe do gráfico"><button type="button" class="tv-tf" data-tf="D" aria-pressed="true">Diário</button><button type="button" class="tv-tf" data-tf="W" aria-pressed="false">Semanal</button></div><div class="tv" id="tv-usd"><span class="tv-off">Gráfico indisponível — abra em <a href="https://www.tradingview.com/chart/?symbol=KRAKEN%3AXMRUSD" target="_blank" rel="noopener">KRAKEN:XMRUSD</a>.</span></div><p>Série da Kraken (KRAKEN:XMRUSD) desenhada pelo TradingView — a mesma fonte do relatório acima.</p></div></article><article class="par" data-par="XMR/BTC"><header><h2>XMR/BTC</h2><div class="preco">0,00804700</div></header><div class="sr estrutura-ajuda"><span class="sr-i"><span class="sr-r">Suporte</span><b>0,00729–0,00740</b><small>−8,0%</small></span><span class="sr-i"><span class="sr-r">Resistência</span><b>0,00819–0,00829</b><small>+1,8%</small></span><button type="button" class="aj" aria-describedby="aj-sr-btc" aria-label="O que significa: Suporte e resistência">?</button><span class="ajt" id="aj-sr-btc" role="tooltip">Níveis manuais mais próximos abaixo e acima da cotação: faixas e linhas como a de 0,00825. O papel vem da posição: linha rompida para cima vira suporte. O estado (rompido, em reteste) é o do fechamento diário.</span></div><div class="tfs"><div class="tf"><h3>Diário</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">0,00813800<small>2026-12-27</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="alta">acima<small>11,02%</small></dd></div><div class="m"><dt>RSI(21)</dt><dd class="">54,9</dd></div><div class="m"><dt>ADX / DI (28/42)</dt><dd class="alta">20,8<small>+16,9 / −15,8</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="baixa">baixa<button type="button" class="aj" aria-describedby="aj-estrutura-btc-diario" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: baixa">?</button><span class="ajt" id="aj-estrutura-btc-diario" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo e fundo mais recentes abaixo dos anteriores. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="fraco">Predomínio de expansão<button type="button" class="aj" aria-describedby="aj-sequencia-btc-diario" aria-label="O que significa: Predomínio de expansão">?</button><span class="ajt" id="aj-sequencia-btc-diario" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos subindo e fundos caindo (faixa abrindo) em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente de baixa dentro de sequência ampliada lateral</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 2 subindo · 1 caindo · 0 iguais<br>Fundos: 1 subindo · 2 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-10-22: 0,00801100<br>2026-11-04: 0,00828900<br>2026-11-26: 0,00873400<br>2026-12-21: 0,00846400</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-09-16: 0,00641100<br>2026-10-10: 0,00621900<br>2026-11-14: 0,00719600<br>2026-12-05: 0,00559100</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip" title="divergencia_bearish_oculta_confirmada">Divergência oculta de baixa no RSI, confirmada</span><span class="chip risco" title="estrutura_de_baixa">Estrutura recente de baixa</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span></div></div><div class="tf"><h3>Semanal</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">0,00804400<small>semana até 2026-12-23</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="alta">acima<small>52,98%</small></dd></div><div class="m"><dt>RSI(14)</dt><dd class="">62,3</dd></div><div class="m"><dt>ADX / DI (14/21)</dt><dd class="alta">46,2<small>+23,7 / −13,5</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="fraco">lateral em expansão<button type="button" class="aj" aria-describedby="aj-estrutura-btc-semanal" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: lateral em expansão">?</button><span class="ajt" id="aj-estrutura-btc-semanal" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo mais alto e fundo mais baixo, a faixa entre eles abrindo. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="alta">Predomínio de alta<button type="button" class="aj" aria-describedby="aj-sequencia-btc-semanal" aria-label="O que significa: Predomínio de alta">?</button><span class="ajt" id="aj-sequencia-btc-semanal" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos subindo em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente lateral dentro de contexto ampliado predominantemente altista</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 3 subindo · 0 caindo · 0 iguais<br>Fundos: 2 subindo · 1 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-06-11: 0,00670000<br>2026-09-17: 0,00776400<br>2026-10-29: 0,00828900<br>2026-11-26: 0,00873400</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-07-09: 0,00492600<br>2026-08-20: 0,00518500<br>2026-10-08: 0,00621900<br>2026-12-03: 0,00559100</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip" title="rompimento_intradiario_000825">Passou de 0,00825 na vela em formação, sem fechar acima</span><span class="chip" title="stalled_pattern">Alta travando (stalled pattern)</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span></div></div></div><div class="grafico"><div class="tv-barra" role="group" aria-label="Timeframe do gráfico"><button type="button" class="tv-tf" data-tf="D" aria-pressed="true">Diário</button><button type="button" class="tv-tf" data-tf="W" aria-pressed="false">Semanal</button></div><div class="tv" id="tv-btc"><span class="tv-off">Gráfico indisponível — abra em <a href="https://www.tradingview.com/chart/?symbol=KRAKEN%3AXMRBTC" target="_blank" rel="noopener">KRAKEN:XMRBTC</a>.</span></div><p>Série da Kraken (KRAKEN:XMRBTC) desenhada pelo TradingView — a mesma fonte do relatório acima.</p></div></article></section>
+<section class="leituras"><h2>Contexto</h2><div class="leitura" data-par="XMR/USD"><span class="lp">XMR/USD</span><div class="lh neutro"><span class="lt">longo</span><span class="lr">na média longa</span><button type="button" class="aj" aria-describedby="aj-usd-longo" aria-label="O que significa: na média longa">?</button><span class="ajt" id="aj-usd-longo" role="tooltip">O fechamento semanal está perto da média das últimas 89 semanas, a menos de uma oscilação semanal típica: nem esticado para cima, nem descontado para baixo.</span><span class="lz">fechou a semana 8,3% abaixo da faixa manual de 410 a 414, perto da média longa (−0,7%), momentum normal, queda ainda forte</span></div><div class="lh atencao"><span class="lt">curto</span><span class="lr">sinais de enfraquecimento</span><button type="button" class="aj" aria-describedby="aj-usd-curto" aria-label="O que significa: sinais de enfraquecimento">?</button><span class="ajt" id="aj-usd-curto" role="tooltip">O fechamento diário trouxe sinais de perda de força, sem nenhum evento nos níveis pontuais manuais.</span><span class="lz">fechamento 11,6% abaixo da média diária</span></div><span class="lradar">região amadurecida sem faixa manual: 241,91–243,22 (score 92, 6 toques, abaixo do fechamento) | 345,76–361,18 (score 83, 16 toques, abaixo do fechamento) | 369,73–383,38 (score 81, 17 toques, abaixo do fechamento)</span></div><div class="leitura" data-par="XMR/BTC"><span class="lp">XMR/BTC</span><div class="lh neutro"><span class="lt">longo</span><span class="lr">acima da média, sem esticamento</span><button type="button" class="aj" aria-describedby="aj-btc-longo" aria-label="O que significa: acima da média, sem esticamento">?</button><span class="ajt" id="aj-btc-longo" role="tooltip">O fechamento está bem acima da média das últimas 89 semanas, sem exagero: é o estado normal de uma tendência de alta.</span><span class="lz">fechou a semana 1,8% abaixo da faixa manual de 0,00819 a 0,00829, bem acima da média longa (+53,0%), momentum normal, alta ainda forte</span></div><div class="lh atencao"><span class="lt">curto</span><span class="lr">rompimento falhou</span><button type="button" class="aj" aria-describedby="aj-btc-curto" aria-label="O que significa: rompimento falhou">?</button><span class="ajt" id="aj-btc-curto" role="tooltip">O preço atravessou um nível pontual manual e fechou de volta no lado anterior: o rompimento não se sustentou.</span><span class="lz">resistência de 0,00825, fechamento 9,4% acima da média diária</span></div><span class="lradar obs">em observação, sem recomendação: 0,00773863–0,00778937 (score 70, 6 toques, abaixo do fechamento) — pivô único com score abaixo de 80</span></div><p class="nota"><b>Longo</b> compara o fechamento semanal com a média das últimas 89 semanas. <b>Curto</b> diz o que aconteceu no fechamento diário, o timeframe de timing, calibrado para 1 a 6 semanas e não para o dia. Perto e longe levam em conta o quanto cada par oscila; amarelo quer dizer <b>vale olhar</b>, não bom nem ruim. Não é recomendação.</p></section>
+<section class="pares"><article class="par" data-par="XMR/USD"><header><h2>XMR/USD</h2><div class="preco">393,21</div></header><div class="sr estrutura-ajuda"><span class="sr-i"><span class="sr-r">Suporte</span><b class="fraco">nenhum nível manual</b></span><span class="sr-i"><span class="sr-r">Resistência</span><b>410–414</b><small>+4,3%</small></span><button type="button" class="aj" aria-describedby="aj-sr-usd" aria-label="O que significa: Suporte e resistência">?</button><span class="ajt" id="aj-sr-usd" role="tooltip">Níveis manuais mais próximos abaixo e acima da cotação: faixas e linhas como a de 550. O papel vem da posição: linha rompida para cima vira suporte. O estado (rompido, em reteste) é o do fechamento diário.</span></div><div class="tfs"><div class="tf"><h3>Diário</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">391,60<small>2026-12-28</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="baixa">abaixo<small>11,64%</small></dd></div><div class="m"><dt>RSI(21)</dt><dd class="">48,0</dd></div><div class="m"><dt>ADX / DI (28/42)</dt><dd class="baixa">26,8<small>+17,1 / −21,0</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="baixa">baixa<button type="button" class="aj" aria-describedby="aj-estrutura-usd-diario" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: baixa">?</button><span class="ajt" id="aj-estrutura-usd-diario" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo e fundo mais recentes abaixo dos anteriores. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="baixa">Baixa consistente<button type="button" class="aj" aria-describedby="aj-sequencia-usd-diario" aria-label="O que significa: Baixa consistente">?</button><span class="ajt" id="aj-sequencia-usd-diario" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos caindo nas 3 comparações de cada grupo. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente e ampliada alinhadas em baixa</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 0 subindo · 3 caindo · 0 iguais<br>Fundos: 0 subindo · 3 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-10-29: 649,40<br>2026-11-04: 647,02<br>2026-11-26: 528,56<br>2026-12-13: 375,74</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-10-30: 572,49<br>2026-11-14: 455,00<br>2026-11-21: 422,00<br>2026-12-05: 236,55</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip risco" title="perda_suporte_confirmada_500">Fechou abaixo de 500: perda de suporte confirmada</span><span class="chip" title="divergencia_bearish_oculta_confirmada">Divergência oculta de baixa no RSI, confirmada</span><span class="chip risco" title="estrutura_de_baixa">Estrutura recente de baixa</span><span class="chip risco" title="di_minus_dominante_com_estrutura_nao_altista">Vendedores no comando, sem estrutura recente de alta</span></div></div><div class="tf"><h3>Semanal</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">378,57<small>semana até 2026-12-23</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="baixa">abaixo<small>0,72%</small></dd></div><div class="m"><dt>RSI(14)</dt><dd class="">41,7</dd></div><div class="m"><dt>ADX / DI (14/21)</dt><dd class="baixa">32,7<small>+16,6 / −26,3</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="fraco">lateral em expansão<button type="button" class="aj" aria-describedby="aj-estrutura-usd-semanal" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: lateral em expansão">?</button><span class="ajt" id="aj-estrutura-usd-semanal" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo mais alto e fundo mais baixo, a faixa entre eles abrindo. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="alta">Predomínio de alta<button type="button" class="aj" aria-describedby="aj-sequencia-usd-semanal" aria-label="O que significa: Predomínio de alta">?</button><span class="ajt" id="aj-sequencia-usd-semanal" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos subindo em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente lateral dentro de contexto ampliado predominantemente altista</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 2 subindo · 1 caindo · 0 iguais<br>Fundos: 2 subindo · 1 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-04-30: 437,58<br>2026-06-11: 426,32<br>2026-09-17: 633,90<br>2026-10-22: 656,74</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-06-04: 292,00<br>2026-06-25: 298,95<br>2026-10-08: 483,00<br>2026-12-03: 236,55</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip risco" title="perda_suporte_confirmada_500">Fechou abaixo de 500: perda de suporte confirmada</span><span class="chip risco" title="perda_estrutura_alta_novo_LL">Fundo mais baixo: estrutura recente de alta perdida</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span><span class="chip risco" title="di_minus_dominante_com_estrutura_nao_altista">Vendedores no comando, sem estrutura recente de alta</span></div></div></div><div class="grafico"><div class="tv-barra" role="group" aria-label="Timeframe do gráfico"><button type="button" class="tv-tf" data-tf="D" aria-pressed="true">Diário</button><button type="button" class="tv-tf" data-tf="W" aria-pressed="false">Semanal</button></div><div class="tv" id="tv-usd"><span class="tv-off">Gráfico indisponível — abra em <a href="https://www.tradingview.com/chart/?symbol=KRAKEN%3AXMRUSD" target="_blank" rel="noopener">KRAKEN:XMRUSD</a>.</span></div><p>Série da Kraken (KRAKEN:XMRUSD) desenhada pelo TradingView — a mesma fonte do relatório acima.</p></div></article><article class="par" data-par="XMR/BTC"><header><h2>XMR/BTC</h2><div class="preco">0,00804700</div></header><div class="sr estrutura-ajuda"><span class="sr-i"><span class="sr-r">Suporte</span><b>0,00729–0,00740</b><small>−8,0%</small></span><span class="sr-i"><span class="sr-r">Resistência</span><b>0,00819–0,00829</b><small>+1,8%</small></span><button type="button" class="aj" aria-describedby="aj-sr-btc" aria-label="O que significa: Suporte e resistência">?</button><span class="ajt" id="aj-sr-btc" role="tooltip">Níveis manuais mais próximos abaixo e acima da cotação: faixas e linhas como a de 0,00825. O papel vem da posição: linha rompida para cima vira suporte. O estado (rompido, em reteste) é o do fechamento diário.</span></div><div class="tfs"><div class="tf"><h3>Diário</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">0,00803400<small>2026-12-28</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="alta">acima<small>9,37%</small></dd></div><div class="m"><dt>RSI(21)</dt><dd class="">53,8</dd></div><div class="m"><dt>ADX / DI (28/42)</dt><dd class="alta">20,4<small>+16,9 / −15,4</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="fraco">lateral em contração<button type="button" class="aj" aria-describedby="aj-estrutura-btc-diario" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: lateral em contração">?</button><span class="ajt" id="aj-estrutura-btc-diario" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo mais baixo e fundo mais alto, a faixa entre eles estreitando. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="alta">Predomínio de alta<button type="button" class="aj" aria-describedby="aj-sequencia-btc-diario" aria-label="O que significa: Predomínio de alta">?</button><span class="ajt" id="aj-sequencia-btc-diario" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos subindo em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 5/5, cada pivô só se confirma após 5 velas fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente lateral dentro de contexto ampliado predominantemente altista</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 2 subindo · 1 caindo · 0 iguais<br>Fundos: 2 subindo · 1 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-10-22: 0,00801100<br>2026-11-04: 0,00828900<br>2026-11-26: 0,00873400<br>2026-12-21: 0,00846400</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-10-10: 0,00621900<br>2026-11-14: 0,00719600<br>2026-12-05: 0,00559100<br>2026-12-23: 0,00743500</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip" title="divergencia_bearish_oculta_confirmada">Divergência oculta de baixa no RSI, confirmada</span><span class="chip" title="novo_HL_apos_fundo_mais_baixo">Fundo mais alto depois de um mais baixo</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span></div></div><div class="tf"><h3>Semanal</h3><dl><div class="m"><dt>Último fechamento</dt><dd class="">0,00804400<small>semana até 2026-12-23</small></dd></div><div class="m"><dt>EMA89 (fechado)</dt><dd class="alta">acima<small>52,98%</small></dd></div><div class="m"><dt>RSI(14)</dt><dd class="">62,3</dd></div><div class="m"><dt>ADX / DI (14/21)</dt><dd class="alta">46,2<small>+23,7 / −13,5</small></dd></div><div class="m estrutura-ajuda"><dt>Estrutura dos últimos pivôs confirmados</dt><dd class="fraco">lateral em expansão<button type="button" class="aj" aria-describedby="aj-estrutura-btc-semanal" aria-label="O que significa: Estrutura dos últimos pivôs confirmados: lateral em expansão">?</button><span class="ajt" id="aj-estrutura-btc-semanal" role="tooltip">Últimos 2 topos e 2 fundos confirmados: topo mais alto e fundo mais baixo, a faixa entre eles abrindo. É a estrutura recente, não a tendência geral: compare com a sequência ampliada. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></dd></div></dl><div class="estrutura-ampliada"><div class="estrutura-resumo estrutura-ajuda"><span>Sequência ampliada</span><strong class="alta">Predomínio de alta<button type="button" class="aj" aria-describedby="aj-sequencia-btc-semanal" aria-label="O que significa: Predomínio de alta">?</button><span class="ajt" id="aj-sequencia-btc-semanal" role="tooltip">Últimos 4 topos e 4 fundos confirmados, janela mais ampla que a da estrutura recente: se as duas discordarem, é diferença de horizonte, não contradição. Agora: topos e fundos subindo em pelo menos 2 das 3 comparações de cada grupo. Atrasa de propósito: com fractal 2/2, cada pivô só se confirma após 2 velas semanais fechadas à direita.</span></strong></div><p class="estrutura-sintese">Estrutura recente lateral dentro de contexto ampliado predominantemente altista</p><details><summary>Ver pivôs e comparações</summary><p>Topos: 3 subindo · 0 caindo · 0 iguais<br>Fundos: 2 subindo · 1 caindo · 0 iguais</p><p><b>Topos, do mais antigo ao mais recente</b><br>2026-06-11: 0,00670000<br>2026-09-17: 0,00776400<br>2026-10-29: 0,00828900<br>2026-11-26: 0,00873400</p><p><b>Fundos, do mais antigo ao mais recente</b><br>2026-07-09: 0,00492600<br>2026-08-20: 0,00518500<br>2026-10-08: 0,00621900<br>2026-12-03: 0,00559100</p><p>Cada grupo de 4 pivôs gera 3 comparações. “Consistente” exige 3 de 3 em ambos os grupos; “predomínio” exige pelo menos 2 de 3 em cada grupo. Empates são neutros. Essa contagem não é uma probabilidade de acerto.</p></details></div><div class="chips"><span class="chip" title="rompimento_intradiario_000825">Passou de 0,00825 na vela em formação, sem fechar acima</span><span class="chip" title="stalled_pattern">Alta travando (stalled pattern)</span><span class="chip risco" title="rompimento_falhou">Rompimento falhou</span></div></div></div><div class="grafico"><div class="tv-barra" role="group" aria-label="Timeframe do gráfico"><button type="button" class="tv-tf" data-tf="D" aria-pressed="true">Diário</button><button type="button" class="tv-tf" data-tf="W" aria-pressed="false">Semanal</button></div><div class="tv" id="tv-btc"><span class="tv-off">Gráfico indisponível — abra em <a href="https://www.tradingview.com/chart/?symbol=KRAKEN%3AXMRBTC" target="_blank" rel="noopener">KRAKEN:XMRBTC</a>.</span></div><p>Série da Kraken (KRAKEN:XMRBTC) desenhada pelo TradingView — a mesma fonte do relatório acima.</p></div></article></section>
 <section class="relatorio"><h2>Relatório completo</h2>
-<pre>timestamp: 2026-12-28 23:02 UTC
+<pre>timestamp: 2026-12-29 00:00 UTC
 fonte: Kraken OHLC — interval=1440 (diario) e interval=10080 (semanal)
 indicadores: RSI e DMI/ADX por Wilder/RMA com periodos por timeframe (RSI diario 21, semanal 14; DMI/ADX diario 28/42, semanal 14/21), EMA(89) exponencial
 nota: campos *_fechado usam apenas velas fechadas; *_provisorio inclui a vela em formacao
@@ -240,83 +240,83 @@ nota: a linha "eventos:" existe so no bloco diario; no semanal ela se chama "eve
 
 XMR/USD
 timeframe: diario
-preco_atual: 389.40
+preco_atual: 393.21
 vela_atual_em_formacao: sim
-candle_atual_data: 2026-12-28
-candle_atual_open: 399.62
-candle_atual_high: 402.85
-candle_atual_low: 377.50
-candle_atual_close_provisorio: 389.40
-candle_atual_var_pct_desde_abertura: -2.56
-ema89: 444.34
+candle_atual_data: 2026-12-29
+candle_atual_open: 393.21
+candle_atual_high: 393.21
+candle_atual_low: 393.21
+candle_atual_close_provisorio: 393.21
+candle_atual_var_pct_desde_abertura: 0.00
+ema89: 443.17
 posicao_vs_ema89: abaixo
-distancia_ema89_pct: -12.36
+distancia_ema89_pct: -11.27
 
 # principais: calculados SOMENTE com velas fechadas
 rsi_length: 21
-rsi_fechado: 49.19
+rsi_fechado: 47.97
 dmi_di_length: 28
 dmi_adx_smoothing: 42
-di_plus_fechado: 17.53
-di_minus_fechado: 20.86
-adx_fechado: 27.24
-ultimo_fechamento_data: 2026-12-27
-ultimo_fechamento_close: 399.57
-ema89_fechada_atual: 444.34
-ema89_fechada_anterior: 445.36
+di_plus_fechado: 17.08
+di_minus_fechado: 21.01
+adx_fechado: 26.84
+ultimo_fechamento_data: 2026-12-28
+ultimo_fechamento_close: 391.60
+ema89_fechada_atual: 443.17
+ema89_fechada_anterior: 444.34
 ema89_cruzamento_fechado: nenhum
-distancia_ema89_fechada_atr: 1.37
-atr14: 32.75
-atr14_pct: 8.20
+distancia_ema89_fechada_atr: 1.60
+atr14: 32.22
+atr14_pct: 8.23
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 47.65
-di_plus_provisorio: 17.08
-di_minus_provisorio: 21.01
-adx_provisorio: 26.84
+rsi_provisorio: 48.25
+di_plus_provisorio: 17.05
+di_minus_provisorio: 20.97
+adx_provisorio: 26.45
 
-candle_fechado_1: data=2026-12-27 open=389.11 high=406.35 low=384.17 close=399.57 direcao=alta corpo=10.46 sombra_sup=6.78 sombra_inf=4.94 volume=9995.5877 ema89=444.34 rsi=49.19 di_plus=17.53 di_minus=20.86 adx=27.24
-candle_fechado_2: data=2026-12-26 open=410.60 high=415.39 low=384.84 close=389.11 direcao=baixa corpo=21.49 sombra_sup=4.79 sombra_inf=4.27 volume=13748.3611 ema89=445.36 rsi=47.53 di_plus=17.93 di_minus=21.27 adx=27.70
-candle_fechado_3: data=2026-12-25 open=384.16 high=417.29 low=379.62 close=410.91 direcao=alta corpo=26.75 sombra_sup=6.38 sombra_inf=4.54 volume=18827.8827 ema89=446.64 rsi=50.84 di_plus=18.49 di_minus=21.94 adx=28.16
+candle_fechado_1: data=2026-12-28 open=399.62 high=402.85 low=377.50 close=391.60 direcao=baixa corpo=8.02 sombra_sup=3.23 sombra_inf=14.10 volume=9665.3385 ema89=443.17 rsi=47.97 di_plus=17.08 di_minus=21.01 adx=26.84
+candle_fechado_2: data=2026-12-27 open=389.11 high=406.35 low=384.17 close=399.57 direcao=alta corpo=10.46 sombra_sup=6.78 sombra_inf=4.94 volume=9995.5877 ema89=444.34 rsi=49.19 di_plus=17.53 di_minus=20.86 adx=27.24
+candle_fechado_3: data=2026-12-26 open=410.60 high=415.39 low=384.84 close=389.11 direcao=baixa corpo=21.49 sombra_sup=4.79 sombra_inf=4.27 volume=13748.3611 ema89=445.36 rsi=47.53 di_plus=17.93 di_minus=21.27 adx=27.70
 
 
 nivel_550_estado: arquivado
 nivel_550_historico: recuperado@2026-10-16 reteste_confirmado@2026-10-17 reteste_confirmado@2026-11-10 em_reteste@2026-11-12 rompimento_falhou@2026-11-13
 nivel_500_estado: arquivado
 nivel_500_historico: em_reteste@2026-11-21 reteste_confirmado@2026-11-23 em_reteste@2026-11-24 rompimento_falhou@2026-11-25 recuperado@2026-11-26
-niveis_mudancas_nesta_vela: arquivado_500
+niveis_mudancas_nesta_vela: nenhuma
 niveis_mudancas_atrasadas: nenhuma
 niveis_manuais_situacao: atual
 niveis_manuais_faixa_mais_proxima: faixa_410_414
-niveis_manuais_distancia_atr: 0.32
+niveis_manuais_distancia_atr: 0.57
 niveis_manuais_suporte_mais_proximo_provisorio: nenhuma
 niveis_manuais_suporte_distancia_atr_provisoria: --
 niveis_manuais_resistencia_mais_proxima_provisoria: faixa_410_414
-niveis_manuais_resistencia_distancia_atr_provisoria: 0.63
+niveis_manuais_resistencia_distancia_atr_provisoria: 0.52
 niveis_manuais_faixa_do_preco_provisoria: nenhuma
 niveis_manuais_suporte_alcancado_pela_minima_provisorio: nenhuma
 niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: nenhuma
 niveis_manuais_alinhamento: alinhado
 niveis_manuais_faixas_corroboradas: 7 de 7
 niveis_manuais_faixas_sem_zona: nenhuma
-zonas_candidatas_a_faixa: 241.90-243.23 score=92 toques=6 (abaixo do fechamento) | 345.76-361.18 score=83 toques=16 (abaixo do fechamento) | 369.73-383.38 score=80 toques=17 (abaixo do fechamento)
+zonas_candidatas_a_faixa: 241.91-243.22 score=92 toques=6 (abaixo do fechamento) | 345.76-361.18 score=83 toques=16 (abaixo do fechamento) | 369.73-383.38 score=81 toques=17 (abaixo do fechamento)
 resistencia_macro_788_811_tipo: resistencia_macro_manual
 resistencia_macro_788_811_inferior: 797.00
 resistencia_macro_788_811_superior: 803.00
 resistencia_macro_788_811_estado: abaixo
-resistencia_macro_788_811_distancia_pct: -51.32
+resistencia_macro_788_811_distancia_pct: -50.85
 
-fracao_periodo_decorrida: 0.960
+fracao_periodo_decorrida: 0.000
 volume_parcial: sim
-volume_atual: 9346.4156
-volume_ultima_fechada: 9995.5877
-volume_media20: 12516.3442
-volume_vs_media_pct: -20.14
+volume_atual: 0.0192
+volume_ultima_fechada: 9665.3385
+volume_media20: 12308.1366
+volume_vs_media_pct: -21.47
 volume_referencia: ultima_vela_fechada
 volume_classificacao: abaixo_da_media
 volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 9970
+trades_vela_atual: 1
 
 estrutura_preco: LH_LL
 estrutura_tendencia: baixa
@@ -331,19 +331,14 @@ divergencia_rsi: bearish_oculta_confirmada
 divergencia_rsi_detalhe_1: tipo=bearish_oculta lado=topo status=confirmada pivo_anterior=2026-11-26 preco_anterior=528.56 rsi_anterior=39.24 pivo_atual=2026-12-13 preco_atual=375.74 rsi_atual=43.09
 divergencia_rsi_provisoria: nenhuma
 
-corpo_pct_range: 47.16
-sombra_sup_pct_range: 30.57
-sombra_inf_pct_range: 22.27
-sombra_sup_vs_corpo: 0.65
-sombra_inf_vs_corpo: 0.47
-candle_atual_corpo_pct_range: 40.32
-candle_atual_sombra_sup_pct_range: 12.74
-candle_atual_sombra_inf_pct_range: 46.94
-candle_atual_sombra_sup_vs_corpo: 0.32
-candle_atual_sombra_inf_vs_corpo: 1.16
+corpo_pct_range: 31.64
+sombra_sup_pct_range: 12.74
+sombra_inf_pct_range: 55.62
+sombra_sup_vs_corpo: 0.40
+sombra_inf_vs_corpo: 1.76
 
 eventos: nenhum cruzamento nesta vela
-mediana_corpo_20: 8.020000
+mediana_corpo_20: 7.135000
 contexto_antes_do_trio: alta_regiao_alta
 padrao_trio_contexto: nao_aplicavel
 padrao_trio_confirmacao_estrutural: contradiz
@@ -352,18 +347,18 @@ padroes_enfraquecimento: nenhum
 tres_soldados_diagnostico: nao_aplicavel
 padrao_candles: nenhum
 padrao_em_formacao: nenhum
-alertas_tecnicos: perda_suporte_confirmada_500, divergencia_bearish_oculta_confirmada, arquivado_500
+alertas_tecnicos: perda_suporte_confirmada_500, divergencia_bearish_oculta_confirmada
 
 zonas_automaticas_total: 6
-zona_auto_1: id=usd|diario|z55 tipo=resistencia status=ativa estado=abaixo score=59 estrutural=398.023882-400.016118 operacional=393.034700-405.005300 centro=399.020000 toques=3 rejeicoes=1 role_reversal=nao dist_pct=-2.41 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_2: id=usd|diario|z57 tipo=suporte status=ativa estado=abaixo score=68 estrutural=406.030947-407.789053 operacional=400.806350-413.013650 centro=406.910000 toques=8 rejeicoes=5 role_reversal=nao dist_pct=-4.30 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_3: id=usd|diario|z77 tipo=suporte status=ativa estado=abaixo score=85 estrutural=409.044315-423.205685 operacional=410.320958-422.818042 centro=416.569500 toques=15 rejeicoes=9 role_reversal=sim dist_pct=-6.52 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_4: id=usd|diario|z63 tipo=suporte status=ativa estado=acima score=80 estrutural=369.733101-383.376899 operacional=370.906675-382.203325 centro=376.555000 toques=17 rejeicoes=8 role_reversal=sim dist_pct=3.41 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_5: id=usd|diario|z56 tipo=suporte status=ativa estado=acima score=73 estrutural=368.362389-371.637611 operacional=364.450000-375.550000 centro=370.000000 toques=15 rejeicoes=10 role_reversal=sim dist_pct=5.24 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_6: id=usd|diario|z43 tipo=resistencia status=ativa estado=acima score=83 estrutural=345.762622-361.177378 operacional=348.167950-358.772050 centro=353.470000 toques=16 rejeicoes=7 role_reversal=sim dist_pct=10.16 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_1: id=usd|diario|z55 tipo=resistencia status=ativa estado=em_teste score=59 estrutural=398.023882-400.016118 operacional=393.034700-405.005300 centro=399.020000 toques=3 rejeicoes=1 role_reversal=nao dist_pct=-1.46 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_2: id=usd|diario|z57 tipo=suporte status=ativa estado=abaixo score=68 estrutural=406.030947-407.789053 operacional=400.806350-413.013650 centro=406.910000 toques=8 rejeicoes=5 role_reversal=nao dist_pct=-3.37 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_3: id=usd|diario|z77 tipo=suporte status=ativa estado=abaixo score=84 estrutural=409.044315-423.205685 operacional=410.189608-422.682692 centro=416.436150 toques=15 rejeicoes=9 role_reversal=sim dist_pct=-5.58 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_4: id=usd|diario|z63 tipo=suporte status=ativa estado=acima score=81 estrutural=369.733102-383.376898 operacional=370.906675-382.203325 centro=376.555000 toques=17 rejeicoes=8 role_reversal=sim dist_pct=4.42 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_5: id=usd|diario|z56 tipo=suporte status=ativa estado=acima score=72 estrutural=368.388825-371.611175 operacional=364.450000-375.550000 centro=370.000000 toques=15 rejeicoes=10 role_reversal=sim dist_pct=6.27 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_6: id=usd|diario|z43 tipo=resistencia status=ativa estado=acima score=83 estrutural=345.762623-361.177377 operacional=348.167950-358.772050 centro=353.470000 toques=16 rejeicoes=7 role_reversal=sim dist_pct=11.24 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 
 confluencia_entrada: nenhuma
-confluencia_pullback: volume_decrescente_na_correcao
+confluencia_pullback: rsi_esfriando, volume_decrescente_na_correcao
 riscos_tecnicos: divergencia_bearish_confirmada, suporte_sob_pressao
 deterioracao_tendencia: estrutura_de_baixa, perda_de_suporte_confirmada, di_minus_dominante_com_estrutura_nao_altista
 
@@ -371,50 +366,50 @@ XMR/BTC
 timeframe: diario
 preco_atual: 0.00804700
 vela_atual_em_formacao: sim
-candle_atual_data: 2026-12-28
-candle_atual_open: 0.00813900
-candle_atual_high: 0.00819100
-candle_atual_low: 0.00785100
+candle_atual_data: 2026-12-29
+candle_atual_open: 0.00804700
+candle_atual_high: 0.00804700
+candle_atual_low: 0.00804700
 candle_atual_close_provisorio: 0.00804700
-candle_atual_var_pct_desde_abertura: -1.13
-ema89: 0.00732997
+candle_atual_var_pct_desde_abertura: 0.00
+ema89: 0.00734561
 posicao_vs_ema89: acima
-distancia_ema89_pct: 9.78
+distancia_ema89_pct: 9.55
 
 # principais: calculados SOMENTE com velas fechadas
 rsi_length: 21
-rsi_fechado: 54.90
+rsi_fechado: 53.83
 dmi_di_length: 28
 dmi_adx_smoothing: 42
-di_plus_fechado: 16.95
-di_minus_fechado: 15.80
-adx_fechado: 20.80
-ultimo_fechamento_data: 2026-12-27
-ultimo_fechamento_close: 0.00813800
-ema89_fechada_atual: 0.00732997
-ema89_fechada_anterior: 0.00731160
+di_plus_fechado: 16.86
+di_minus_fechado: 15.44
+adx_fechado: 20.41
+ultimo_fechamento_data: 2026-12-28
+ultimo_fechamento_close: 0.00803400
+ema89_fechada_atual: 0.00734561
+ema89_fechada_anterior: 0.00732997
 ema89_cruzamento_fechado: nenhum
-distancia_ema89_fechada_atr: 1.46
-atr14: 0.00055260
-atr14_pct: 6.79
+distancia_ema89_fechada_atr: 1.28
+atr14: 0.00053742
+atr14_pct: 6.69
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento diario. NAO sao a referencia principal.
-rsi_provisorio: 53.96
-di_plus_provisorio: 16.86
-di_minus_provisorio: 15.44
-adx_provisorio: 20.41
+rsi_provisorio: 53.95
+di_plus_provisorio: 16.84
+di_minus_provisorio: 15.43
+adx_provisorio: 20.03
 
-candle_fechado_1: data=2026-12-27 open=0.00790100 high=0.00814800 low=0.00779100 close=0.00813800 direcao=alta corpo=0.00023700 sombra_sup=0.00001000 sombra_inf=0.00011000 volume=2670.4898 ema89=0.00732997 rsi=54.90 di_plus=16.95 di_minus=15.80 adx=20.80
-candle_fechado_2: data=2026-12-26 open=0.00823100 high=0.00835900 low=0.00777600 close=0.00795900 direcao=baixa corpo=0.00027200 sombra_sup=0.00012800 sombra_inf=0.00018300 volume=4887.1342 ema89=0.00731160 rsi=53.38 di_plus=17.37 di_minus=16.19 adx=21.22
-candle_fechado_3: data=2026-12-25 open=0.00784000 high=0.00834500 low=0.00763600 close=0.00827100 direcao=alta corpo=0.00043100 sombra_sup=0.00007400 sombra_inf=0.00020400 volume=7719.5951 ema89=0.00729689 rsi=56.54 di_plus=17.96 di_minus=16.83 adx=21.65
+candle_fechado_1: data=2026-12-28 open=0.00813900 high=0.00819100 low=0.00785100 close=0.00803400 direcao=baixa corpo=0.00010500 sombra_sup=0.00005200 sombra_inf=0.00018300 volume=5795.8637 ema89=0.00734561 rsi=53.83 di_plus=16.86 di_minus=15.44 adx=20.41
+candle_fechado_2: data=2026-12-27 open=0.00790100 high=0.00814800 low=0.00779100 close=0.00813800 direcao=alta corpo=0.00023700 sombra_sup=0.00001000 sombra_inf=0.00011000 volume=2670.4898 ema89=0.00732997 rsi=54.90 di_plus=16.95 di_minus=15.80 adx=20.80
+candle_fechado_3: data=2026-12-26 open=0.00823100 high=0.00835900 low=0.00777600 close=0.00795900 direcao=baixa corpo=0.00027200 sombra_sup=0.00012800 sombra_inf=0.00018300 volume=4887.1342 ema89=0.00731160 rsi=53.38 di_plus=17.37 di_minus=16.19 adx=21.22
 
 
 nivel_000825_estado: rompimento_falhou
 nivel_000825_direcao: alta
 nivel_000825_preco_rompimento: 0.00857100
 nivel_000825_rompeu_em: 2026-11-25
-nivel_000825_ultimo_contato: 2026-12-27
+nivel_000825_ultimo_contato: 2026-12-28
 nivel_000825_afastado: nao
 nivel_000825_historico: rompimento_falhou@2026-11-26 recuperado@2026-12-21 rompimento_falhou@2026-12-22
 nivel_000730_estado: rompimento_falhou
@@ -422,100 +417,95 @@ nivel_000730_direcao: baixa
 nivel_000730_preco_rompimento: 0.00682300
 nivel_000730_rompeu_em: 2026-11-27
 nivel_000730_ultimo_contato: 2026-12-23
-nivel_000730_afastado: sim
+nivel_000730_afastado: nao
 nivel_000730_historico: reteste_confirmado@2026-12-09 em_reteste@2026-12-10 reteste_confirmado@2026-12-11 em_reteste@2026-12-12 rompimento_falhou@2026-12-13
 niveis_mudancas_nesta_vela: nenhuma
 niveis_mudancas_atrasadas: nenhuma
 niveis_manuais_situacao: atual
 niveis_manuais_faixa_mais_proxima: faixa_0_00819_0_00829
-niveis_manuais_distancia_atr: 0.09
+niveis_manuais_distancia_atr: 0.29
 niveis_manuais_suporte_mais_proximo_provisorio: faixa_0_00729_0_0074
-niveis_manuais_suporte_distancia_atr_provisoria: 1.17
+niveis_manuais_suporte_distancia_atr_provisoria: 1.20
 niveis_manuais_resistencia_mais_proxima_provisoria: faixa_0_00819_0_00829
-niveis_manuais_resistencia_distancia_atr_provisoria: 0.26
+niveis_manuais_resistencia_distancia_atr_provisoria: 0.27
 niveis_manuais_faixa_do_preco_provisoria: nenhuma
 niveis_manuais_suporte_alcancado_pela_minima_provisorio: nenhuma
-niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: faixa_0_00819_0_00829
-niveis_manuais_alinhamento: parcial
-niveis_manuais_faixas_corroboradas: 7 de 8
-niveis_manuais_faixas_sem_zona: faixa_0_00729_0_0074
+niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: nenhuma
+niveis_manuais_alinhamento: alinhado
+niveis_manuais_faixas_corroboradas: 8 de 8
+niveis_manuais_faixas_sem_zona: nenhuma
 zonas_candidatas_a_faixa: 0.00773863-0.00778937 score=70 toques=6 (abaixo do fechamento)
 
-fracao_periodo_decorrida: 0.960
+fracao_periodo_decorrida: 0.000
 volume_parcial: sim
-volume_atual: 5318.1796
-volume_ultima_fechada: 2670.4898
-volume_media20: 5936.2556
-volume_vs_media_pct: -55.01
+volume_atual: 0.0135
+volume_ultima_fechada: 5795.8637
+volume_media20: 6066.0393
+volume_vs_media_pct: -4.45
 volume_referencia: ultima_vela_fechada
-volume_classificacao: contracao_forte
-volume_tendencia_3_fechadas: decrescente
-trades_vela_atual: 5619
+volume_classificacao: normal
+volume_tendencia_3_fechadas: irregular
+trades_vela_atual: 1
 
-estrutura_preco: LH_LL
-estrutura_tendencia: baixa
+estrutura_preco: LH_HL
+estrutura_tendencia: lateral_contracao
 estrutura_ultimo_topo: LH
-estrutura_ultimo_fundo: LL
-estrutura_eventos: nenhum
+estrutura_ultimo_fundo: HL
+estrutura_eventos: novo_HL_apos_fundo_mais_baixo
 pivos_fractal: 5/5
 pivos_topos_recentes: 2026-11-04=0.00828900 2026-11-26=0.00873400 2026-12-21=0.00846400
-pivos_fundos_recentes: 2026-10-10=0.00621900 2026-11-14=0.00719600 2026-12-05=0.00559100
+pivos_fundos_recentes: 2026-11-14=0.00719600 2026-12-05=0.00559100 2026-12-23=0.00743500
 
 divergencia_rsi: bearish_oculta_confirmada
 divergencia_rsi_detalhe_1: tipo=bearish_oculta lado=topo status=confirmada pivo_anterior=2026-11-26 preco_anterior=0.00873400 rsi_anterior=49.05 pivo_atual=2026-12-21 preco_atual=0.00846400 rsi_atual=59.72
 divergencia_rsi_provisoria: nenhuma
 
-corpo_pct_range: 66.39
-sombra_sup_pct_range: 2.80
-sombra_inf_pct_range: 30.81
-sombra_sup_vs_corpo: 0.04
-sombra_inf_vs_corpo: 0.46
-candle_atual_corpo_pct_range: 27.06
-candle_atual_sombra_sup_pct_range: 15.29
-candle_atual_sombra_inf_pct_range: 57.65
-candle_atual_sombra_sup_vs_corpo: 0.57
-candle_atual_sombra_inf_vs_corpo: 2.13
+corpo_pct_range: 30.88
+sombra_sup_pct_range: 15.29
+sombra_inf_pct_range: 53.82
+sombra_sup_vs_corpo: 0.50
+sombra_inf_vs_corpo: 1.74
 
 eventos: nenhum cruzamento nesta vela
-mediana_corpo_20: 0.00022450
-contexto_antes_do_trio: regiao_baixa
+mediana_corpo_20: 0.00021600
+contexto_antes_do_trio: alta
 padrao_trio_contexto: nao_aplicavel
-padrao_trio_confirmacao_estrutural: confirma
+padrao_trio_confirmacao_estrutural: neutro
 padrao_trio_evidencias_fraqueza: divergencia_bearish_oculta
 padroes_enfraquecimento: nenhum
 tres_soldados_diagnostico: nao_aplicavel
 padrao_candles: nenhum
 padrao_em_formacao: nenhum
-alertas_tecnicos: divergencia_bearish_oculta_confirmada
+alertas_tecnicos: divergencia_bearish_oculta_confirmada, novo_HL_apos_fundo_mais_baixo
 
 zonas_automaticas_total: 6
 zona_auto_1: id=btc|diario|z86 tipo=resistencia status=ativa estado=em_teste score=93 estrutural=0.00799086-0.00824914 operacional=0.00799820-0.00824180 centro=0.00812000 toques=4 rejeicoes=3 role_reversal=nao dist_pct=-0.90 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_2: id=btc|diario|z89 tipo=resistencia status=ativa estado=abaixo score=61 estrutural=0.00826504-0.00848796 operacional=0.00820862-0.00845863 centro=0.00833362 toques=3 rejeicoes=2 role_reversal=nao dist_pct=-3.44 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_3: id=btc|diario|z94 tipo=resistencia status=enfraquecida estado=abaixo score=40 estrutural=0.00870710-0.00876090 operacional=0.00860299-0.00886501 centro=0.00873400 toques=1 rejeicoes=1 role_reversal=nao dist_pct=-7.87 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_2: id=btc|diario|z89 tipo=resistencia status=ativa estado=abaixo score=60 estrutural=0.00826504-0.00848796 operacional=0.00822129-0.00847168 centro=0.00834649 toques=3 rejeicoes=2 role_reversal=nao dist_pct=-3.59 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_3: id=btc|diario|z94 tipo=resistencia status=enfraquecida estado=abaixo score=40 estrutural=0.00870713-0.00876087 operacional=0.00860299-0.00886501 centro=0.00873400 toques=1 rejeicoes=1 role_reversal=nao dist_pct=-7.87 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 zona_auto_4: id=btc|diario|z65 tipo=resistencia status=ativa estado=acima score=70 estrutural=0.00773863-0.00778937 operacional=0.00764754-0.00788046 centro=0.00776400 toques=6 rejeicoes=2 role_reversal=nao dist_pct=3.65 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_5: id=btc|diario|z93 tipo=suporte status=ativa estado=acima score=57 estrutural=0.00717466-0.00721734 operacional=0.00708806-0.00730394 centro=0.00719600 toques=3 rejeicoes=1 role_reversal=nao dist_pct=11.83 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_6: id=btc|diario|z24 tipo=resistencia status=ativa estado=acima score=74 estrutural=0.00698024-0.00711376 operacional=0.00694129-0.00715270 centro=0.00704700 toques=7 rejeicoes=4 role_reversal=nao dist_pct=14.19 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_5: id=btc|diario|z95 tipo=suporte status=candidata estado=acima score=40 estrutural=0.00740813-0.00746187 operacional=0.00732347-0.00754653 centro=0.00743500 toques=1 rejeicoes=1 role_reversal=nao dist_pct=8.23 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_6: id=btc|diario|z93 tipo=suporte status=ativa estado=acima score=56 estrutural=0.00717466-0.00721734 operacional=0.00708806-0.00730394 centro=0.00719600 toques=3 rejeicoes=1 role_reversal=nao dist_pct=11.83 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 
 confluencia_entrada: di_plus_dominante
-confluencia_pullback: di_plus_ainda_dominante, volume_decrescente_na_correcao
+confluencia_pullback: novo_HL_formado, rsi_esfriando, di_plus_ainda_dominante
 riscos_tecnicos: divergencia_bearish_confirmada
-deterioracao_tendencia: estrutura_de_baixa, rompimento_falhou
+deterioracao_tendencia: rompimento_falhou
 
 ========== GRAFICO SEMANAL ==========
 
 XMR/USD
 timeframe: semanal
-preco_atual: 389.40
+preco_atual: 393.21
 vela_atual_em_formacao: sim
 candle_atual_data: 2026-12-24
 candle_atual_open: 378.22
 candle_atual_high: 417.29
 candle_atual_low: 365.49
-candle_atual_close_provisorio: 389.40
-candle_atual_var_pct_desde_abertura: 2.96
+candle_atual_close_provisorio: 393.21
+candle_atual_var_pct_desde_abertura: 3.96
 ema89: 381.30
 posicao_vs_ema89: acima
-distancia_ema89_pct: 2.12
+distancia_ema89_pct: 3.12
 
 # principais: calculados SOMENTE com velas semanais fechadas
 rsi_length: 14
@@ -543,7 +533,7 @@ atr14_pct: 22.22
 
 # PROVISORIOS: incluem a vela em formacao e PODEM MUDAR ate o
 # fechamento semanal. NAO sao a referencia principal.
-rsi_provisorio: 43.08
+rsi_provisorio: 43.54
 di_plus_provisorio: 18.00
 di_minus_provisorio: 25.12
 adx_provisorio: 31.94
@@ -575,7 +565,7 @@ niveis_manuais_distancia_atr: 0.37
 niveis_manuais_suporte_mais_proximo_provisorio: nenhuma
 niveis_manuais_suporte_distancia_atr_provisoria: --
 niveis_manuais_resistencia_mais_proxima_provisoria: faixa_410_414
-niveis_manuais_resistencia_distancia_atr_provisoria: 0.24
+niveis_manuais_resistencia_distancia_atr_provisoria: 0.20
 niveis_manuais_faixa_do_preco_provisoria: nenhuma
 niveis_manuais_suporte_alcancado_pela_minima_provisorio: nenhuma
 niveis_manuais_resistencia_alcancada_pela_maxima_provisoria: faixa_410_414
@@ -587,22 +577,22 @@ resistencia_macro_788_811_tipo: resistencia_macro_manual
 resistencia_macro_788_811_inferior: 797.00
 resistencia_macro_788_811_superior: 803.00
 resistencia_macro_788_811_estado: abaixo
-resistencia_macro_788_811_distancia_pct: -51.32
+resistencia_macro_788_811_distancia_pct: -50.85
 
-fracao_periodo_decorrida: 0.709
+fracao_periodo_decorrida: 0.714
 volume_parcial: sim
-volume_atual: 63268.7223
+volume_atual: 63587.6644
 volume_ultima_fechada: 89819.9262
 volume_media20: 74143.1376
 volume_vs_media_pct: 21.14
 volume_referencia: ultima_vela_fechada
 volume_classificacao: acima_da_media
 volume_tendencia_3_fechadas: irregular
-trades_vela_atual: 53812
-volume_semana_dias_fechados: 4
-volume_semana_soma_dias_fechados: 53922.3067
-volume_semanas_anteriores_mesmos_dias_media: 53505.5164
-volume_semana_vs_equivalente_pct: 0.78
+trades_vela_atual: 54177
+volume_semana_dias_fechados: 5
+volume_semana_soma_dias_fechados: 63587.6452
+volume_semanas_anteriores_mesmos_dias_media: 66486.4227
+volume_semana_vs_equivalente_pct: -4.36
 volume_semana_semanas_comparadas: 8
 
 estrutura_preco: HH_LL
@@ -622,11 +612,11 @@ sombra_sup_pct_range: 26.47
 sombra_inf_pct_range: 5.05
 sombra_sup_vs_corpo: 0.39
 sombra_inf_vs_corpo: 0.07
-candle_atual_corpo_pct_range: 21.58
-candle_atual_sombra_sup_pct_range: 53.84
+candle_atual_corpo_pct_range: 28.94
+candle_atual_sombra_sup_pct_range: 46.49
 candle_atual_sombra_inf_pct_range: 24.58
-candle_atual_sombra_sup_vs_corpo: 2.49
-candle_atual_sombra_inf_vs_corpo: 1.14
+candle_atual_sombra_sup_vs_corpo: 1.61
+candle_atual_sombra_inf_vs_corpo: 0.85
 
 eventos_semanal: nenhum cruzamento nesta vela
 mediana_corpo_20: 27.925000
@@ -641,12 +631,12 @@ padrao_em_formacao: nenhum
 alertas_tecnicos: perda_suporte_confirmada_500, perda_estrutura_alta_novo_LL
 
 zonas_automaticas_total: 6
-zona_auto_1: id=usd|semanal|z13 tipo=resistencia status=ativa estado=abaixo score=83 estrutural=417.076104-440.503896 operacional=421.026663-433.849811 centro=427.438237 toques=5 rejeicoes=3 role_reversal=nao dist_pct=-8.90 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_2: id=usd|semanal|z29 tipo=suporte status=ativa estado=abaixo score=74 estrutural=451.774894-460.185106 operacional=449.140300-462.819700 centro=455.980000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-14.60 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_3: id=usd|semanal|z14 tipo=resistencia status=ativa estado=abaixo score=74 estrutural=467.004376-472.495624 operacional=462.703750-476.796250 centro=469.750000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-17.10 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
-zona_auto_4: id=usd|semanal|z24 tipo=suporte status=ativa estado=acima score=78 estrutural=374.794894-386.325106 operacional=374.851600-386.268400 centro=380.560000 toques=7 rejeicoes=3 role_reversal=nao dist_pct=2.32 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_5: id=usd|semanal|z23 tipo=suporte status=ativa estado=acima score=100 estrutural=337.047827-360.972173 operacional=343.029194-353.476784 centro=348.252989 toques=5 rejeicoes=3 role_reversal=sim dist_pct=11.82 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
-zona_auto_6: id=usd|semanal|z26 tipo=suporte status=ativa estado=acima score=86 estrutural=310.186835-321.633165 operacional=311.171350-320.648650 centro=315.910000 toques=4 rejeicoes=3 role_reversal=nao dist_pct=23.26 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_1: id=usd|semanal|z13 tipo=resistencia status=ativa estado=abaixo score=83 estrutural=417.076104-440.503896 operacional=421.026663-433.849811 centro=427.438237 toques=5 rejeicoes=3 role_reversal=nao dist_pct=-8.01 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_2: id=usd|semanal|z29 tipo=suporte status=ativa estado=abaixo score=74 estrutural=451.774894-460.185106 operacional=449.140300-462.819700 centro=455.980000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-13.77 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_3: id=usd|semanal|z14 tipo=resistencia status=ativa estado=abaixo score=74 estrutural=467.004376-472.495624 operacional=462.703750-476.796250 centro=469.750000 toques=6 rejeicoes=4 role_reversal=nao dist_pct=-16.29 confluencia_manual=nao confluencia_faixa=sim confluencia_macro=nao confluencia_qualquer=sim
+zona_auto_4: id=usd|semanal|z24 tipo=suporte status=ativa estado=acima score=78 estrutural=374.794894-386.325106 operacional=374.851600-386.268400 centro=380.560000 toques=7 rejeicoes=3 role_reversal=nao dist_pct=3.32 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_5: id=usd|semanal|z23 tipo=suporte status=ativa estado=acima score=100 estrutural=337.047827-360.972173 operacional=343.029194-353.476784 centro=348.252989 toques=5 rejeicoes=3 role_reversal=sim dist_pct=12.91 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
+zona_auto_6: id=usd|semanal|z26 tipo=suporte status=ativa estado=acima score=86 estrutural=310.186835-321.633165 operacional=311.171350-320.648650 centro=315.910000 toques=4 rejeicoes=3 role_reversal=nao dist_pct=24.47 confluencia_manual=nao confluencia_faixa=nao confluencia_macro=nao confluencia_qualquer=nao
 
 confluencia_entrada: nenhuma
 confluencia_pullback: nenhuma
@@ -734,20 +724,20 @@ niveis_manuais_faixas_corroboradas: 7 de 8
 niveis_manuais_faixas_sem_zona: regiao_suporte_0_00579_0_005845
 zonas_candidatas_a_faixa: nenhuma
 
-fracao_periodo_decorrida: 0.709
+fracao_periodo_decorrida: 0.714
 volume_parcial: sim
-volume_atual: 25751.7244
+volume_atual: 26229.4221
 volume_ultima_fechada: 51002.4420
 volume_media20: 16581.7124
 volume_vs_media_pct: 207.58
 volume_referencia: ultima_vela_fechada
 volume_classificacao: expansao_forte
 volume_tendencia_3_fechadas: crescente
-trades_vela_atual: 33718
-volume_semana_dias_fechados: 4
-volume_semana_soma_dias_fechados: 20433.5449
-volume_semanas_anteriores_mesmos_dias_media: 15125.9771
-volume_semana_vs_equivalente_pct: 35.09
+trades_vela_atual: 34036
+volume_semana_dias_fechados: 5
+volume_semana_soma_dias_fechados: 26229.4086
+volume_semanas_anteriores_mesmos_dias_media: 18972.8437
+volume_semana_vs_equivalente_pct: 38.25
 volume_semana_semanas_comparadas: 8
 
 estrutura_preco: HH_LL
