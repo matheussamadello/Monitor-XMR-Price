@@ -54,6 +54,12 @@ jobs:
 
             node monitor.mjs
 
+            rm -f docs/candidatos-v5.json
+            if ! python3 -B triagem/gerar6.py XMR; then
+              echo '::warning::Triagem indisponível'
+              rm -f docs/candidatos-v5.json docs/candidatos-v5.tmp
+            fi
+
             git add docs
             if git diff --cached --quiet; then
               echo "nada mudou"
